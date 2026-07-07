@@ -25,6 +25,10 @@ Templates/
 
 ## 📈 Progress
 
+## 📊 Progress
+
+## 📈 Progress
+
 - [ ] Basics
 - [ ] Arrays
 - [ ] Sorting
@@ -39,5 +43,6 @@ Templates/
 - [ ] Dynamic Programming
 
 ---
+**Total Problems Solved:** 8
 
 ⭐ Learning one problem at a time.
